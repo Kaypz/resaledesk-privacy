@@ -1,0 +1,1 @@
+# resaledesk-privacy
